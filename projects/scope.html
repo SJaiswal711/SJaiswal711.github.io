@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cosmological parameter estimation with SCoPE, Shambhavi Jaiswal</title>
+<meta name="description" content="A parallel MCMC code for cosmological parameters, with an emulator designed to cut the number of slow Boltzmann-solver runs.">
+<link rel="canonical" href="https://sjaiswal711.github.io/projects/scope.html">
+<link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+  try { if (localStorage.getItem("theme") === "dark") document.documentElement.dataset.theme = "dark"; } catch (e) {}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="home" href="../index.html">Shambhavi Jaiswal</a>
+    <nav aria-label="Main">
+      <a href="../index.html#research">Research</a>
+      <a href="../index.html#publications">Publications</a>
+      <a href="../index.html#experience">Experience</a>
+      <a href="../index.html#skills">Skills</a>
+    </nav>
+    <a class="switch academic" href="../personal.html" aria-label="Switch to the personal side">
+      <span class="on">Academic</span><span class="track"><span class="knob"></span></span><span>Personal</span>
+    </a>
+    <button id="theme" type="button">Dark<span> mode</span></button>
+  </div>
+</header>
+
+<main id="main" class="project">
+  <div class="wrap">
+    <p class="back"><a href="../index.html#experience">All projects</a></p>
+    <h1>Cosmological parameter estimation with SCoPE</h1>
+    <p class="meta"><em>Jul 2025 to present</em> with <a href="https://cmb.physics.wisc.edu/staff/das-santanu">Dr. Santanu Das</a> and <a href="https://sps.iitmandi.ac.in/faculty_personal.php?id=4jqlmfr">Dr. Krishna Mohan Parattu</a></p>
+    <p class="lead">A parallel MCMC code for cosmological parameters, with an emulator designed to cut the number of slow Boltzmann-solver runs.</p>
+    <p class="go">
+      <a href="https://arxiv.org/abs/1403.1271">Original SCoPE paper (2014)</a>
+      
+      <!-- Slides: put the PDF in the files folder, then remove the arrows around the next line -->
+      <!-- <a href="../files/scope-slides.pdf">Slides</a> -->
+      <!-- Code: write the repository address, then remove the arrows around the next line -->
+      <!-- <a href="https://github.com/sjaiswal711/scope">Code</a> -->
+    </p>
+
+    <figure>
+      <img class="on-light" src="../images/posterior.png" width="867" height="615" alt="Contours of a toy posterior in matter density and Hubble constant, with samples as dots."><img class="on-dark" src="../images/posterior-dark.png" width="867" height="615" alt="Contours of a toy posterior in matter density and Hubble constant, with samples as dots.">
+      <figcaption>Samples and 68% and 95% regions of a toy posterior</figcaption>
+    </figure>
+
+    <h2>Problem</h2>
+    <p>Each step of a cosmological MCMC normally needs a new CAMB run, and those runs take most of the time.</p>
+    <h2>My work</h2>
+    <p>I develop and test the MPI-parallel code, am building an emulator that learns the solver's output, and integrated the Planck likelihoods through clik.</p>
+    <h2>Status</h2>
+    <p>Paper in preparation.</p>
+
+    <!-- To add a section, copy these lines below this comment and change the words:
+    <h2>Heading</h2>
+    <p>Text.</p>
+    -->
+    <!-- To add a figure, put the image in the images folder and copy these lines below this comment:
+    <figure>
+      <img src="../images/my-plot.png" alt="What the plot shows">
+      <figcaption>Caption</figcaption>
+    </figure>
+    -->
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Shambhavi Jaiswal, 2026</span>
+    <a href="mailto:sjaiswal0711@gmail.com">sjaiswal0711@gmail.com</a>
+  </div>
+</footer>
+<script src="../assets/theme.js"></script>
+</body>
+</html>

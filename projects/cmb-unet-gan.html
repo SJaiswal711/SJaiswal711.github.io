@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Algorithms for CMB analysis, Shambhavi Jaiswal</title>
+<meta name="description" content="A neural network that removes the Galaxy from CMB maps and corrects the telescope beam in one step.">
+<link rel="canonical" href="https://sjaiswal711.github.io/projects/cmb-unet-gan.html">
+<link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+  try { if (localStorage.getItem("theme") === "dark") document.documentElement.dataset.theme = "dark"; } catch (e) {}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="home" href="../index.html">Shambhavi Jaiswal</a>
+    <nav aria-label="Main">
+      <a href="../index.html#research">Research</a>
+      <a href="../index.html#publications">Publications</a>
+      <a href="../index.html#experience">Experience</a>
+      <a href="../index.html#skills">Skills</a>
+    </nav>
+    <a class="switch academic" href="../personal.html" aria-label="Switch to the personal side">
+      <span class="on">Academic</span><span class="track"><span class="knob"></span></span><span>Personal</span>
+    </a>
+    <button id="theme" type="button">Dark<span> mode</span></button>
+  </div>
+</header>
+
+<main id="main" class="project">
+  <div class="wrap">
+    <p class="back"><a href="../index.html#experience">All projects</a></p>
+    <h1>Algorithms for CMB analysis</h1>
+    <p class="meta"><em>Oct 2024 to Mar 2025, Project Associate I, IIT Mandi</em> with <a href="https://cmb.physics.wisc.edu/staff/das-santanu">Dr. Santanu Das</a> and <a href="https://sps.iitmandi.ac.in/faculty_personal.php?id=4jqlmfr">Dr. Krishna Mohan Parattu</a></p>
+    <p class="lead">A neural network that removes the Galaxy from CMB maps and corrects the telescope beam in one step.</p>
+    <p class="go">
+      <a href="https://doi.org/10.1088/1475-7516/2026/05/091">Paper</a>
+      <a href="https://arxiv.org/abs/2509.00139">arXiv</a>
+      <!-- Slides: put the PDF in the files folder, then remove the arrows around the next line -->
+      <!-- <a href="../files/cmb-unet-gan-slides.pdf">Slides</a> -->
+      <!-- Code: write the repository address, then remove the arrows around the next line -->
+      <!-- <a href="https://github.com/sjaiswal711/cmb-unet-gan">Code</a> -->
+    </p>
+
+    <figure>
+      <img class="on-light" src="../images/spectrum.png" width="867" height="615" alt="Line plot of the CMB temperature power spectrum against multipole, with a grey cosmic variance band."><img class="on-dark" src="../images/spectrum-dark.png" width="867" height="615" alt="Line plot of the CMB temperature power spectrum against multipole, with a grey cosmic variance band.">
+      <figcaption>CMB temperature power spectrum from CAMB, with cosmic variance in grey</figcaption>
+    </figure>
+
+    <h2>Problem</h2>
+    <p>Our Galaxy shines in front of the CMB, and an asymmetric beam blurs what is left.</p>
+    <h2>My work</h2>
+    <p>I simulated Planck-like temperature and <span class="nowrap">E-mode</span> skies with real beam shapes, scan patterns, foregrounds and anisotropic noise, and worked on the <span class="nowrap">U-Net</span> GAN.</p>
+    <h2>Result</h2>
+    <p>Outside the Galactic region, the recovered maps differ from the truth by about 2 μK in temperature and less than 0.5 μK in polarisation.</p>
+    <h2>Try it</h2>
+    <p>The <a href="../index.html">map on the home page</a> shows the same goal with a simpler method: ILC on six simulated frequency channels.</p>
+
+    <!-- To add a section, copy these lines below this comment and change the words:
+    <h2>Heading</h2>
+    <p>Text.</p>
+    -->
+    <!-- To add a figure, put the image in the images folder and copy these lines below this comment:
+    <figure>
+      <img src="../images/my-plot.png" alt="What the plot shows">
+      <figcaption>Caption</figcaption>
+    </figure>
+    -->
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Shambhavi Jaiswal, 2026</span>
+    <a href="mailto:sjaiswal0711@gmail.com">sjaiswal0711@gmail.com</a>
+  </div>
+</footer>
+<script src="../assets/theme.js"></script>
+</body>
+</html>

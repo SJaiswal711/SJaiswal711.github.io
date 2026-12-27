@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shapes of transiting objects from light curves, Shambhavi Jaiswal</title>
+<meta name="description" content="A neural network that recovers the outline of whatever crossed a star, using only the light curve.">
+<link rel="canonical" href="https://sjaiswal711.github.io/projects/transit-shapes.html">
+<link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+  try { if (localStorage.getItem("theme") === "dark") document.documentElement.dataset.theme = "dark"; } catch (e) {}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="home" href="../index.html">Shambhavi Jaiswal</a>
+    <nav aria-label="Main">
+      <a href="../index.html#research">Research</a>
+      <a href="../index.html#publications">Publications</a>
+      <a href="../index.html#experience">Experience</a>
+      <a href="../index.html#skills">Skills</a>
+    </nav>
+    <a class="switch academic" href="../personal.html" aria-label="Switch to the personal side">
+      <span class="on">Academic</span><span class="track"><span class="knob"></span></span><span>Personal</span>
+    </a>
+    <button id="theme" type="button">Dark<span> mode</span></button>
+  </div>
+</header>
+
+<main id="main" class="project">
+  <div class="wrap">
+    <p class="back"><a href="../index.html#experience">All projects</a></p>
+    <h1>Shapes of transiting objects from light curves</h1>
+    <p class="meta"><em>Apr to Jul 2025, Project Associate I, IIT Tirupati</em> with <a href="https://physics.iittp.ac.in/DrVikram.html">Dr. Vikram Khaire</a></p>
+    <p class="lead">A neural network that recovers the outline of whatever crossed a star, using only the light curve.</p>
+    <p class="go">
+      <a href="https://arxiv.org/abs/2612.19266">Paper</a>
+      <!-- Slides: put the PDF in the files folder, then remove the arrows around the next line -->
+      <!-- <a href="../files/transit-shapes-slides.pdf">Slides</a> -->
+      <!-- Code: write the repository address, then remove the arrows around the next line -->
+      <!-- <a href="https://github.com/sjaiswal711/transit-shapes">Code</a> -->
+    </p>
+
+    <figure>
+      <img class="on-light" src="../images/shapes.png" width="867" height="615" alt="Light curves of a disc and an irregular shape with the same area."><img class="on-dark" src="../images/shapes-dark.png" width="867" height="615" alt="Light curves of a disc and an irregular shape with the same area.">
+      <figcaption>Two objects of equal area leave different light curves</figcaption>
+    </figure>
+
+    <h2>Problem</h2>
+    <p>A light curve hides the shape of the object, so unusual transits such as exocomets are hard to recognise.</p>
+    <h2>Method</h2>
+    <p>A convolutional network trained on about a million simulated light curves of irregular shapes.</p>
+    <h2>Result</h2>
+    <p>In simulated tests with signal-to-noise of at least 200, the classifier reaches a precision of about 97% or better. Recall falls from about 80% for the largest objects to 45% for the smallest.</p>
+    <h2>Team</h2>
+    <p><a href="https://physics.iittp.ac.in/postdocs.html">Gitika Shukla</a>, <a href="https://physics.iittp.ac.in/DrVikram.html">Vikram Khaire</a>, <a href="https://orcid.org/0009-0000-7205-6044">Obasho M</a>, Shambhavi Jaiswal, <a href="https://theabraham2000.github.io/">Abraham Mathews</a>, <a href="https://www.seti.org/people/isabel-angelo/">Isabel Angelo</a> and <a href="https://seti.org/our-scientists/vishal-gajjar">Vishal Gajjar</a></p>
+
+    <!-- To add a section, copy these lines below this comment and change the words:
+    <h2>Heading</h2>
+    <p>Text.</p>
+    -->
+    <!-- To add a figure, put the image in the images folder and copy these lines below this comment:
+    <figure>
+      <img src="../images/my-plot.png" alt="What the plot shows">
+      <figcaption>Caption</figcaption>
+    </figure>
+    -->
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Shambhavi Jaiswal, 2026</span>
+    <a href="mailto:sjaiswal0711@gmail.com">sjaiswal0711@gmail.com</a>
+  </div>
+</footer>
+<script src="../assets/theme.js"></script>
+</body>
+</html>
